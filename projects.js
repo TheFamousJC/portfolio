@@ -1,5 +1,19 @@
-// Verified public launch destinations, audited November 19, 2026.
+// Verified public launch destinations.
 window.PROJECT_DETAILS = {
+  "CodeHub": {
+    "title": "CodeHub",
+    "description": "Find reusable code, libraries, and beginner-friendly contribution opportunities. Compare open-source projects and save promising finds to shareable collections.",
+    "note": "Browser app for learners and developers looking for a head start",
+    "label": "Launch CodeHub",
+    "url": "https://thefamousjc.github.io/CodeHub/",
+    "featured": true,
+    "privateSource": true,
+    "image": false,
+    "language": "JavaScript",
+    "topics": ["open source", "code search", "developer tools"],
+    "updated": "2026-12-02T00:00:00Z",
+    "launchVerified": "2026-12-02"
+  },
   "EdgePredict": {
     "title": "EdgePredict",
     "description": "Create nonprofit newsletters and impact reports from CSV data, and explore donor, grant, volunteer, redaction and board-report workflows.",
