@@ -5,14 +5,14 @@ window.PROJECT_DETAILS = {
     "description": "Find reusable code, libraries, and beginner-friendly contribution opportunities. Compare open-source projects and save promising finds to shareable collections.",
     "note": "Browser app for learners and developers looking for a head start",
     "label": "Launch CodeHub",
-    "url": "https://thefamousjc.github.io/CodeHub/",
+    "url": "https://codehub.3sci-labs.workers.dev/",
     "featured": true,
     "privateSource": true,
     "image": false,
     "language": "JavaScript",
     "topics": ["open source", "code search", "developer tools"],
     "updated": "2026-12-02T00:00:00Z",
-    "launchVerified": "2026-12-02"
+    "launchVerified": "2026-12-03"
   },
   "EdgePredict": {
     "title": "EdgePredict",
