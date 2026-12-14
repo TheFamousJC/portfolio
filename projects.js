@@ -1,5 +1,24 @@
 // Verified public launch destinations.
 window.PROJECT_DETAILS = {
+  "the-92": {
+    "title": "Stadium Tour",
+    "description": "Fly a helicopter or ride a roller coaster around the grounds of 134 football clubs across England, Wales and Scotland. Pick your club, circle the stands and follow the route on the map.",
+    "note": "Interactive 3D tour · 8 leagues · no sign-in",
+    "label": "Launch Stadium Tour",
+    "url": "https://thefamousjc.github.io/the-92/",
+    "featured": true,
+    "language": "JavaScript",
+    "topics": [
+      "football",
+      "stadiums",
+      "3D",
+      "Three.js"
+    ],
+    "updated": "2026-12-14T12:00:00Z",
+    "image": "preview-stadium-tour.jpg",
+    "screenshotNote": "CELTIC PARK · GLASGOW",
+    "launchVerified": "2026-12-14"
+  },
   "CodeHub": {
     "title": "CodeHub",
     "description": "Find reusable code, libraries, and beginner-friendly contribution opportunities. Compare open-source projects and save promising finds to shareable collections.",
