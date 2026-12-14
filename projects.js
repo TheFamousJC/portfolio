@@ -3,7 +3,7 @@ window.PROJECT_DETAILS = {
   "vessel-anatomy-lab": {
     "title": "Vessel · Anatomy Lab",
     "description": "Pilot a miniature submarine through the human body. Explore 27 routes and 160 stations, follow anatomical labels and test your knowledge with a quiz at each stop.",
-    "note": "3Sci Labs ClinicMedia · Interactive 3D teaching model",
+    "note": "3Sci Medical · Interactive 3D teaching model",
     "label": "Launch Vessel",
     "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
     "featured": true,
