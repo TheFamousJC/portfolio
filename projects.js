@@ -1,5 +1,19 @@
 // Verified public launch destinations.
 window.PROJECT_DETAILS = {
+  "vessel-anatomy-lab": {
+    "title": "Vessel · Anatomy Lab",
+    "description": "Pilot a miniature submarine through the human body. Explore 27 routes and 160 stations, follow anatomical labels and test your knowledge with a quiz at each stop.",
+    "note": "3Sci Labs ClinicMedia · Interactive 3D teaching model",
+    "label": "Launch Vessel",
+    "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
+    "featured": true,
+    "language": "JavaScript",
+    "topics": ["anatomy", "medical education", "3D", "Three.js"],
+    "updated": "2026-12-14T16:00:00Z",
+    "image": "preview-vessel.jpg",
+    "screenshotNote": "JEJUNUM · DIGESTIVE TRACT",
+    "launchVerified": "2026-12-14"
+  },
   "the-92": {
     "title": "Stadium Tour",
     "description": "Fly a helicopter or ride a roller coaster around the grounds of 134 football clubs across England, Wales and Scotland. Pick your club, circle the stands and follow the route on the map.",
