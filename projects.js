@@ -2,16 +2,16 @@
 window.PROJECT_DETAILS = {
   "vessel-anatomy-lab": {
     "title": "Vessel · Anatomy Lab",
-    "description": "Pilot a miniature submarine through the human body. Explore 27 routes and 160 stations, follow anatomical labels and test your knowledge with a quiz at each stop.",
-    "note": "3Sci Medical · Interactive 3D teaching model",
+    "description": "Explore the brain, lungs and heart, then place labels on anatomical illustrations. Follow 27 submarine routes inside and around the body.",
+    "note": "Medical Media · Interactive anatomy",
     "label": "Launch Vessel",
     "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
     "featured": true,
     "language": "JavaScript",
     "topics": ["anatomy", "medical education", "3D", "Three.js"],
-    "updated": "2026-12-14T16:00:00Z",
+    "updated": "2026-12-15T12:00:00Z",
     "image": "preview-vessel.jpg",
-    "screenshotNote": "JEJUNUM · DIGESTIVE TRACT",
+    "screenshotNote": "MEDICAL MEDIA · ANATOMY",
     "launchVerified": "2026-12-14"
   },
   "the-92": {
