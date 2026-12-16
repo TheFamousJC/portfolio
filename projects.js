@@ -2,14 +2,14 @@
 window.PROJECT_DETAILS = {
   "vessel-anatomy-lab": {
     "title": "Medical Media · Anatomy Academy",
-    "description": "Explore six organs and five body maps. Match X-rays, CT and MRI scans to anatomy in Radiology, compare disease in Pathology and inspect cells in Histology.",
+    "description": "Explore the body in 3D, study six organs and practise labelling 11 anatomy plates with regional skeleton views. Compare whole-body imaging with anatomy in Radiology, then explore Pathology and Histology.",
     "note": "27 submarine routes · Label quizzes",
     "label": "Launch Medical Media",
     "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
     "featured": true,
     "language": "JavaScript",
     "topics": ["anatomy", "medical education", "radiology", "pathology", "histology", "3D", "Three.js"],
-    "updated": "2026-12-16T07:17:00Z",
+    "updated": "2026-12-16T07:39:19Z",
     "image": "preview-vessel.jpg",
     "screenshotNote": "ORGANS · MAPS · LABS",
     "launchVerified": "2026-12-16"
