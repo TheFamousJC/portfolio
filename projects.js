@@ -2,8 +2,8 @@
 window.PROJECT_DETAILS = {
   "vessel-anatomy-lab": {
     "title": "Medical Media · Anatomy Academy",
-    "description": "Explore the body in 3D, study six organs and practise labelling 13 atlas topics, including skin, hair, nails and the complete digestive system. Compare whole-body imaging with anatomy in Radiology, then explore Pathology and Histology.",
-    "note": "27 submarine routes · Label quizzes",
+    "description": "Explore the body in 3D, visit eleven organ labs and practise labelling 13 atlas topics, including skin, hair, nails and the complete digestive system. Compare whole-body imaging with anatomy in Radiology, then explore eight pathology comparisons and 15 histology topics.",
+    "note": "29 submarine routes · Label quizzes",
     "label": "Launch Medical Media",
     "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
     "featured": true,
