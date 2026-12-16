@@ -16,8 +16,8 @@ window.PROJECT_DETAILS = {
   },
   "the-92": {
     "title": "Stadium Tour",
-    "description": "Fly a helicopter or ride a roller coaster around the grounds of 134 football clubs across England, Wales and Scotland. Pick your club, circle the stands and follow the route on the map.",
-    "note": "Interactive 3D tour · 8 leagues · no sign-in",
+    "description": "Choose one of 10 European countries or start at Wembley and visit all 264 football clubs in alphabetical order. Circle each stadium by helicopter or roller coaster.",
+    "note": "Interactive 3D tour · 265 stops · no sign-in",
     "label": "Launch Stadium Tour",
     "url": "https://thefamousjc.github.io/the-92/",
     "featured": true,
@@ -28,10 +28,10 @@ window.PROJECT_DETAILS = {
       "3D",
       "Three.js"
     ],
-    "updated": "2026-12-14T12:00:00Z",
-    "image": "preview-stadium-tour.jpg",
-    "screenshotNote": "CELTIC PARK · GLASGOW",
-    "launchVerified": "2026-12-14"
+    "updated": "2026-12-16T12:00:00Z",
+    "image": "preview-stadium-tour.jpg?v=264",
+    "screenshotNote": "10 COUNTRIES · 264 CLUBS",
+    "launchVerified": "2026-12-16"
   },
   "CodeHub": {
     "title": "CodeHub",
