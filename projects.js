@@ -1,18 +1,18 @@
 // Verified public launch destinations.
 window.PROJECT_DETAILS = {
   "vessel-anatomy-lab": {
-    "title": "Vessel · Anatomy Lab",
-    "description": "Explore the brain, lungs and heart, then place labels on anatomical illustrations. Follow 27 submarine routes inside and around the body.",
-    "note": "Medical Media · Interactive anatomy",
-    "label": "Launch Vessel",
+    "title": "Medical Media · Anatomy Academy",
+    "description": "Explore six organs and five body maps. Match X-rays, CT and MRI scans to anatomy in Radiology, compare disease in Pathology and inspect cells in Histology.",
+    "note": "27 submarine routes · Label quizzes",
+    "label": "Launch Medical Media",
     "url": "https://thefamousjc.github.io/vessel-anatomy-lab/",
     "featured": true,
     "language": "JavaScript",
-    "topics": ["anatomy", "medical education", "3D", "Three.js"],
-    "updated": "2026-12-15T12:00:00Z",
+    "topics": ["anatomy", "medical education", "radiology", "pathology", "histology", "3D", "Three.js"],
+    "updated": "2026-12-16T07:17:00Z",
     "image": "preview-vessel.jpg",
-    "screenshotNote": "MEDICAL MEDIA · ANATOMY",
-    "launchVerified": "2026-12-14"
+    "screenshotNote": "ORGANS · MAPS · LABS",
+    "launchVerified": "2026-12-16"
   },
   "the-92": {
     "title": "Stadium Tour",

@@ -19,3 +19,5 @@ Layover is a featured hosted app at https://layover-guide.3sci-labs.workers.dev/
 Cloudflare publishing: Node.js 22+ and the official Wrangler CLI. Run node tools/build-site.mjs, then npx wrangler deploy. The build copies an explicit allowlist of public files into dist/; Git metadata, source tools and credentials are excluded. No runtime server, paid services or secrets are required for the portfolio website. Existing project apps retain their own hosting URLs. GitHub remains the source repository. The original Pages site stays available.
 
 Layover preview refreshed November 1, 2026 with its illustrated airport-to-town background. Search and in-app driving estimates require each visitor’s own TomTom key, entered in the app.
+
+Medical Media · Anatomy Academy preview includes MRI of Human Brain by Asnaebsa (https://commons.wikimedia.org/wiki/File:MRI_of_Human_Brain.jpg), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), displayed at reduced size in the homepage screenshot.
