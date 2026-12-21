@@ -27,4 +27,5 @@ function render(){
  }
 }
 async function refresh(){try{let all=[];for(let page=1;;page++){const response=await fetch(`https://api.github.com/users/${user}/repos?per_page=100&sort=updated&page=${page}`,{headers:{Accept:'application/vnd.github+json'}});if(!response.ok)throw new Error('GitHub unavailable');const batch=await response.json();if(!Array.isArray(batch))throw new Error('Invalid response');all.push(...batch);if(batch.length<100)break;}repos=includeFeatured(all);filters();render();$('#status').textContent='Up to date · public repositories + featured apps';}catch{$('#status').textContent='Saved snapshot · '+(window.PORTFOLIO_DATA.snapshotDate||'date unavailable')+' · live refresh unavailable';}}
+$('#search').value=new URLSearchParams(location.search).get('q')||'';
 $('#search').addEventListener('input',render);$('#sort').addEventListener('change',render);filters();render();refresh();

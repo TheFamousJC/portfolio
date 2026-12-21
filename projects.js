@@ -1,5 +1,19 @@
 // Verified public launch destinations.
 window.PROJECT_DETAILS = {
+  "reachwise": {
+    "title": "Reachwise for LinkedIn",
+    "description": "Test a LinkedIn draft against your network, estimate organic reach and compare rewrites. Explore a sample audience or import your own connections and post analytics.",
+    "note": "3Sci Labs · Browser demo with sample data · Publishing disabled",
+    "label": "Launch Reachwise",
+    "url": "https://reachwise.3sci-labs.workers.dev/",
+    "featured": true,
+    "externalOnly": true,
+    "language": "JavaScript",
+    "topics": ["LinkedIn", "analytics", "content calendar", "social media", "local AI"],
+    "updated": "2026-12-21T12:46:00Z",
+    "image": "preview-reachwise.jpg",
+    "launchVerified": "2026-12-21"
+  },
   "vessel-anatomy-lab": {
     "title": "Medical Media · Anatomy Academy",
     "description": "Explore the body in 3D, visit eleven organ labs and practise labelling 13 atlas topics, including skin, hair, nails and the complete digestive system. Compare whole-body imaging with anatomy in Radiology, then explore eight pathology comparisons and 15 histology topics.",
